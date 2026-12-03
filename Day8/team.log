@@ -1,0 +1,188 @@
+2026-12-02 13:45:40,628 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-02 13:46:38,783 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:38,789 supervisor -> FINISH (No actionable request: empty message, no owner or customer input, and no pending order.)
+2026-12-02 13:46:38,791 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:48,608 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:48,610 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:48,611 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:49,385 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:49,386 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:49,387 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:50,362 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:50,363 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:50,364 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:51,109 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:51,110 supervisor -> FINISH (No actionable content: empty message and no order)
+2026-12-02 13:46:51,111 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:51,779 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:51,780 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:51,781 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:52,421 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:52,422 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:52,423 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:53,120 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:53,121 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:53,122 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:54,862 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:54,863 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:54,864 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:56,324 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:56,325 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:56,326 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:56,851 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:56,859 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:56,861 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:57,301 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:57,302 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:57,303 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:57,989 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:57,990 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:57,991 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:58,411 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:58,412 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:58,413 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:59,038 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:59,039 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:59,040 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:02,469 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:02,470 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:47:02,471 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:05,087 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:05,088 supervisor -> FINISH (No owner request, no customer query, and no pending order; nothing to process.)
+2026-12-02 13:47:05,088 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:08,429 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:08,430 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:47:08,431 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:20,369 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:20,370 supervisor -> FINISH (No owner request, no customer query, and no pending order to process.)
+2026-12-02 13:47:20,375 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:48:07,417 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:07,422 supervisor -> sales (Customer asks about price, a sales inquiry.)
+2026-12-02 13:48:08,022 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:08,486 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:09,435 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 13:48:40,392 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:40,393 supervisor -> sales (Customer provided order details and appears to want to place an order, so route to sales.)
+2026-12-02 13:48:41,349 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,382 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,386 sales: order={'name': 'raj', 'item': 'cupcake', 'qty': 3, 'date': 'dec 10', 'eggless': False, 'total': 240}
+2026-12-02 13:48:42,897 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,898 supervisor -> operations (Order exists and sales already handled; now needs processing)
+2026-12-02 13:49:01,847 owner_approval: approved=True
+2026-12-02 13:49:01,848 operations: saved and invoiced Rs 240
+2026-12-02 13:49:01,849 supervisor -> FINISH (order handled)
+2026-12-03 10:09:50,357 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-03 10:10:37,116 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:10:37,120 supervisor -> FINISH (No owner request, no customer query, and no pending order to process.)
+2026-12-03 10:10:37,131 error
+Traceback (most recent call last):
+  File "c:\Users\janga\Desktop\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-03 10:11:07,628 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:07,628 supervisor -> sales (Customer appears to be ordering cupcakes (name, item, quantity) without a completed order flag)
+2026-12-03 10:11:08,112 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:08,794 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-03 10:11:13,945 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:13,946 supervisor -> sales (Customer is providing order details, indicating a sales inquiry)
+2026-12-03 10:11:14,685 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:15,438 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:15,442 sales: order={'name': 'raj', 'item': 'cupcake', 'qty': 10, 'date': 'Dec 10', 'eggless': False, 'total': 800}
+2026-12-03 10:11:16,229 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 10:11:16,229 supervisor -> operations (Order exists (has_order true) and hasn't been processed yet; sales already acted.)
