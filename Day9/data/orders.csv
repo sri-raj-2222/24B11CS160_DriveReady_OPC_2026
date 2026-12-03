@@ -1,0 +1,5 @@
+name,item,qty,date,eggless,total
+
+naidu,cupcake,2,dec2,False,160
+surya,chocolate cake,1,dec3,False,650
+raj,cupcake,3,dec 10,False,240

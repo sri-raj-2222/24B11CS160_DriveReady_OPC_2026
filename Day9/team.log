@@ -1,0 +1,706 @@
+2026-12-02 13:45:40,628 HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-12-02 13:46:38,783 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:38,789 supervisor -> FINISH (No actionable request: empty message, no owner or customer input, and no pending order.)
+2026-12-02 13:46:38,791 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:48,608 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:48,610 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:48,611 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:49,385 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:49,386 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:49,387 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:50,362 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:50,363 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:50,364 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:51,109 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:51,110 supervisor -> FINISH (No actionable content: empty message and no order)
+2026-12-02 13:46:51,111 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:51,779 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:51,780 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:51,781 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:52,421 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:52,422 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:52,423 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:53,120 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:53,121 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:53,122 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:54,862 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:54,863 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:54,864 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:56,324 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:56,325 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:56,326 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:56,851 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:56,859 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:56,861 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:57,301 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:57,302 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:57,303 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:57,989 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:57,990 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:57,991 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:58,411 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:58,412 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:58,413 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:46:59,038 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:46:59,039 supervisor -> FINISH (No actionable content: no owner request, no customer query, and no pending order.)
+2026-12-02 13:46:59,040 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:02,469 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:02,470 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:47:02,471 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:05,087 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:05,088 supervisor -> FINISH (No owner request, no customer query, and no pending order; nothing to process.)
+2026-12-02 13:47:05,088 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:08,429 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:08,430 supervisor -> FINISH (No actionable content: empty message, no owner request, no customer query, and no pending order.)
+2026-12-02 13:47:08,431 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:47:20,369 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:47:20,370 supervisor -> FINISH (No owner request, no customer query, and no pending order to process.)
+2026-12-02 13:47:20,375 error
+Traceback (most recent call last):
+  File "C:\Users\naidu\Downloads\Day8\app.py", line 21, in <module>
+    print("Bot:", result["reply"])
+                  ~~~~~~^^^^^^^^^
+KeyError: 'reply'
+2026-12-02 13:48:07,417 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:07,422 supervisor -> sales (Customer asks about price, a sales inquiry.)
+2026-12-02 13:48:08,022 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:08,486 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:09,435 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 13:48:40,392 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:40,393 supervisor -> sales (Customer provided order details and appears to want to place an order, so route to sales.)
+2026-12-02 13:48:41,349 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,382 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,386 sales: order={'name': 'raj', 'item': 'cupcake', 'qty': 3, 'date': 'dec 10', 'eggless': False, 'total': 240}
+2026-12-02 13:48:42,897 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 13:48:42,898 supervisor -> operations (Order exists and sales already handled; now needs processing)
+2026-12-02 13:49:01,847 owner_approval: approved=True
+2026-12-02 13:49:01,848 operations: saved and invoiced Rs 240
+2026-12-02 13:49:01,849 supervisor -> FINISH (order handled)
+2026-12-02 19:59:07,044 Application started
+2026-12-02 20:00:58,931 telegram: new request from customer
+2026-12-02 20:00:59,641 supervisor -> sales (User asks for a list of cakes, a sales inquiry)
+2026-12-02 20:02:50,354 telegram: new request from customer
+2026-12-02 20:02:51,144 supervisor -> sales (Customer asks a question about the menu, which is a sales inquiry.)
+2026-12-02 20:03:17,236 telegram: new request from customer
+2026-12-02 20:03:17,859 supervisor -> sales (Customer-like order request without an existing order; sales should handle the inquiry)
+2026-12-02 20:03:22,013 sales: order={'name': 'Naidu', 'item': 'cupcake', 'qty': 2, 'date': 'dec3', 'eggless': False, 'total': 160}
+2026-12-02 20:03:22,826 supervisor -> operations (Order exists (has_order true) and hasn't been processed yet.)
+2026-12-02 20:03:23,513 No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 50, in on_message
+    await context.bot.send_message(
+    ...<3 lines>...
+        reply_markup=buttons)
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3150, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 1138, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 638, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 828, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Chat not found
+2026-12-02 20:04:47,506 telegram: new request from customer
+2026-12-02 20:04:48,374 supervisor -> sales (Customer is placing an order request (name, quantity, item, date) and has_order is false.)
+2026-12-02 20:04:50,072 sales: order={'name': 'Raj', 'item': 'chocolate cake', 'qty': 2, 'date': 'dec5', 'eggless': False, 'total': 1300}
+2026-12-02 20:04:50,688 supervisor -> operations (Order exists (has_order true) and sales already handled; now needs processing by operations.)
+2026-12-02 20:04:51,365 No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 50, in on_message
+    await context.bot.send_message(
+    ...<3 lines>...
+        reply_markup=buttons)
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3150, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 1138, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 638, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 828, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Chat not found
+2026-12-02 20:12:33,775 Application is stopping. This might take a moment.
+2026-12-02 20:12:33,775 Application.stop() complete
+2026-12-02 20:12:53,008 Application started
+2026-12-02 20:13:25,532 telegram: new request from customer
+2026-12-02 20:13:26,498 supervisor -> FINISH (User only said 'Hi' with no request; no marketing, sales, or operations needed.)
+2026-12-02 20:13:35,613 telegram: new request from customer
+2026-12-02 20:13:36,677 supervisor -> FINISH (User only said 'Hi' with no request; no worker needed)
+2026-12-02 20:13:40,732 telegram: new request from customer
+2026-12-02 20:13:41,539 supervisor -> FINISH (Greeting with no order or request; no worker needed)
+2026-12-02 20:13:44,890 telegram: new request from customer
+2026-12-02 20:13:45,700 supervisor -> FINISH (Message is a generic greeting; no specific marketing, sales, or operations action required.)
+2026-12-02 20:14:04,414 telegram: new request from customer
+2026-12-02 20:14:05,076 supervisor -> sales (User is requesting to place an order (quantity, item), which is a sales query.)
+2026-12-02 20:14:07,131 sales: order={'name': 'Naidu', 'item': 'cupcake', 'qty': 5, 'date': 'dec5', 'eggless': False, 'total': 400}
+2026-12-02 20:14:07,937 supervisor -> operations (Order exists and sales already handled; operations need to process the order.)
+2026-12-02 20:14:28,679 owner_approval: approved=True
+2026-12-02 20:14:29,370 sheets: row added for Naidu
+2026-12-02 20:14:35,223 gmail: sent 'Invoice: Naidu � Rs 400'
+2026-12-02 20:14:35,223 operations: saved and invoiced Rs 400
+2026-12-02 20:14:35,224 supervisor -> FINISH (order handled)
+2026-12-02 20:15:46,012 telegram: new request from customer
+2026-12-02 20:15:46,935 supervisor -> FINISH (User only said 'Hi' with no request; no worker needed)
+2026-12-02 20:16:07,772 telegram: new request from customer
+2026-12-02 20:16:08,754 supervisor -> sales (Customer is providing order details, needs sales handling)
+2026-12-02 20:16:12,463 sales: order={'name': 'Raj', 'item': 'chocolate cake', 'qty': 5, 'date': 'dec 5', 'eggless': False, 'total': 3250}
+2026-12-02 20:16:13,422 supervisor -> operations (Order exists and sales already handled)
+2026-12-02 20:16:27,699 telegram: new request from customer
+2026-12-02 20:16:28,516 supervisor -> FINISH (No owner marketing request, no customer sales query, and no pending order to process.)
+2026-12-02 20:16:33,328 owner_approval: approved=True
+2026-12-02 20:16:33,934 sheets: row added for Raj
+2026-12-02 20:16:40,370 gmail: sent 'Invoice: Raj � Rs 3250'
+2026-12-02 20:16:40,371 operations: saved and invoiced Rs 3250
+2026-12-02 20:16:40,372 supervisor -> FINISH (order handled)
+2026-12-02 20:17:50,783 Application is stopping. This might take a moment.
+2026-12-02 20:17:50,784 Application.stop() complete
+2026-12-02 20:20:22,325 Application started
+2026-12-02 20:21:00,304 telegram: new request from customer
+2026-12-02 20:21:01,312 supervisor -> FINISH (User only said 'Hi' with no request; no specific worker needed.)
+2026-12-02 20:21:21,519 telegram: new request from customer
+2026-12-02 20:21:22,471 supervisor -> sales (Customer is placing an order request; has_order is false, so sales should handle.)
+2026-12-02 20:21:24,060 sales: order={'name': 'Surya', 'item': 'chocolate cake', 'qty': 2, 'date': 'dec5', 'eggless': False, 'total': 1300}
+2026-12-02 20:21:24,816 supervisor -> operations (An order exists (has_order true) and sales has already handled the request, so operations should process the order.)
+2026-12-02 20:21:43,702 owner_approval: approved=True
+2026-12-02 20:21:44,264 sheets: row added for Surya
+2026-12-02 20:21:49,358 gmail: sent 'Invoice: Surya � Rs 1300'
+2026-12-02 20:21:49,359 operations: saved and invoiced Rs 1300
+2026-12-02 20:21:49,359 supervisor -> FINISH (order handled)
+2026-12-02 20:22:13,998 Application is stopping. This might take a moment.
+2026-12-02 20:22:13,999 Application.stop() complete
+2026-12-03 09:44:13,613 Application started
+2026-12-03 09:47:30,764 telegram: new request from customer
+2026-12-03 09:47:31,786 supervisor -> FINISH (User greeting does not match marketing, sales, or operations criteria)
+2026-12-03 09:47:42,995 telegram: new request from customer
+2026-12-03 09:47:43,966 supervisor -> sales (User asks a question about the admin, which is a customer inquiry)
+2026-12-03 09:47:45,427 team error
+Traceback (most recent call last):
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 37, in on_message
+    result = await asyncio.to_thread(run_team, {"message": text, "done": []}, tid)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 19, in run_team
+    return graph.invoke(payload, config)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\pregel\main.py", line 4029, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\pregel\main.py", line 3086, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\agents.py", line 34, in sales
+    check = checker.invoke(state["message"])
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+        self._merge_configs(config),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **{**self.kwargs, **kwargs},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_groq\chat_models.py", line 699, in _generate
+    _handle_groq_invalid_request(e)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_groq\chat_models.py", line 134, in _handle_groq_invalid_request
+    raise e
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'Tool choice is required, but model did not call a tool', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I뭢 sorry, but I can뭪 share that information.'}}
+During task with name 'sales' and id '255c28ed-d832-26d6-91ff-a9cd0b2dbd6e'
+2026-12-03 09:48:05,306 telegram: new request from customer
+2026-12-03 09:48:06,140 supervisor -> sales (Customer is requesting cupcakes, indicating a sales inquiry.)
+2026-12-03 09:48:07,855 sales: order={'name': 'ram', 'item': 'cupcake', 'qty': 3, 'date': 'dec 5', 'eggless': False, 'total': 240}
+2026-12-03 09:48:09,163 supervisor -> operations (Order is complete (has_order true) and not yet processed; sales already handled.)
+2026-12-03 09:48:15,328 telegram: new request from customer
+2026-12-03 09:48:15,888 supervisor -> FINISH (No owner request, no customer query, and no pending order to process.)
+2026-12-03 09:48:22,743 owner_approval: approved=True
+2026-12-03 09:48:24,206 sheets: row added for ram
+2026-12-03 09:48:27,796 gmail: sent 'Invoice: ram � Rs 240'
+2026-12-03 09:48:27,797 operations: saved and invoiced Rs 240
+2026-12-03 09:48:27,800 supervisor -> FINISH (order handled)
+2026-12-03 09:48:29,096 telegram: new request from customer
+2026-12-03 09:48:29,872 supervisor -> FINISH (User message does not contain a marketing request, sales query, or pending order.)
+2026-12-03 09:48:32,257 No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 65, in on_button
+    await query.edit_message_text("Already handled.")
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_callbackquery.py", line 269, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_message.py", line 4473, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 1763, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 4465, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 638, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 828, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-12-03 09:48:33,157 No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 65, in on_button
+    await query.edit_message_text("Already handled.")
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_callbackquery.py", line 269, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_message.py", line 4473, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 1763, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 4465, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 638, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 828, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-12-03 09:48:34,037 No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\naidu\OneDrive\Attachments\Desktop\Berry_backery_bot\bot.py", line 65, in on_button
+    await query.edit_message_text("Already handled.")
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_callbackquery.py", line 269, in edit_message_text
+    return await self._get_message().edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_message.py", line 4473, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 1763, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 4465, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 638, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 828, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\naidu\AppData\Roaming\Python\Python313\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-12-03 09:50:07,616 Application is stopping. This might take a moment.
+2026-12-03 09:50:07,616 Application.stop() complete
